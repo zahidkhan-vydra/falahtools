@@ -41,10 +41,20 @@
   }
   rewriteLinks();
   document.addEventListener('DOMContentLoaded',rewriteLinks);
-  new MutationObserver(rewriteLinks).observe(document.documentElement,{childList:true,subtree:true});
+  new MutationObserver(function(mutations){
+    mutations.forEach(function(m){
+      m.addedNodes.forEach(function(node){
+        if(node.nodeType!==1)return;
+        var list=[];
+        if(node.matches&&node.matches('a[href^="#/"]'))list.push(node);
+        if(node.querySelectorAll)node.querySelectorAll('a[href^="#/"]').forEach(function(a){list.push(a);});
+        list.forEach(function(a){var f=routeFile(a.getAttribute('href'));if(f)a.setAttribute('href',new URL(f,root).href);});
+      });
+    });
+  }).observe(document.documentElement,{childList:true,subtree:true});
 })();
 
-/* FalahTool local pictures: one picture file for every tool, no picture links. */
+/* falahtool local pictures: one picture file for every tool, no picture links. */
 (function(){
   var script=document.currentScript;
   var root=new URL('../',script.src);
@@ -52,6 +62,7 @@
   var pillar={"bmi-chart-what-your-number-means":"bmi","compound-interest-how-money-grows":"compound-interest","emi-calculator-guide-loan-interest-explained":"emi","exact-age-in-years-months-and-days":"age","fiverr-vs-upwork-fee-which-is-cheaper":"freelance","gpa-calculator-guide-for-students":"gpa","gst-and-vat-explained-with-examples":"gst","how-many-words-in-a-5-minute-speech":"reading-time","how-to-calculate-percentage-fast":"percentage","how-to-make-a-strong-password":"password","pakistan-salary-tax-2026-27-guide":"tax","zakat-calculator-guide-nisab-and-2-5-percent":"zakat"};
   window.FalahLocalPictures=tools;
   function pictureUrl(tool){return new URL('images/tools/'+tool+'.webp',root).href;}
+  function thumbUrl(tool){return new URL('images/thumbs/'+tool+'.webp',root).href;}
   function toolFromHref(href){
     if(!href)return null;
     var m=String(href).match(/#\/tool\/([a-z0-9-]+)/); if(m&&tools[m[1]])return m[1];
@@ -69,10 +80,11 @@
     return null;
   }
   function label(tool){return tool.replace(/-/g,' ');}
-  function setImg(img,tool,alt){
-    var src=pictureUrl(tool);
+  function setImg(img,tool,alt,useThumb){
+    var src=useThumb?thumbUrl(tool):pictureUrl(tool);
     if(img.getAttribute('src')!==src)img.setAttribute('src',src);
-    img.alt=alt||(label(tool)+' picture');
+    var a=alt||(label(tool)+' picture');
+    if(img.alt!==a)img.alt=a;
     img.dataset.localPicture=tool;
   }
   function decorateToolCards(){
@@ -82,11 +94,11 @@
       if(!img){
         img=document.createElement('img');
         img.dataset.localCard='1'; img.className='local-tool-card-picture';
-        img.loading='lazy'; img.decoding='async'; img.width=640; img.height=360;
+        img.loading='lazy'; img.decoding='async'; img.setAttribute('fetchpriority','low'); img.width=640; img.height=360;
         a.insertBefore(img,a.firstChild);
       }
       var name=a.querySelector('.font-bold');
-      setImg(img,tool,(name?name.textContent.trim():label(tool))+' picture');
+      setImg(img,tool,(name?name.textContent.trim():label(tool))+' picture',true);
     });
   }
   function decorateBlogCards(){
@@ -97,10 +109,10 @@
       if(!img){
         img=document.createElement('img');
         img.dataset.localBlogCard='1'; img.className='local-blog-card-picture';
-        img.loading='lazy'; img.decoding='async'; img.width=800; img.height=450;
+        img.loading='lazy'; img.decoding='async'; img.setAttribute('fetchpriority','low'); img.width=800; img.height=450;
         article.insertBefore(img,article.firstChild);
       }
-      setImg(img,tool,link.textContent.trim()+' picture');
+      setImg(img,tool,link.textContent.trim()+' picture',true);
     });
   }
   function currentTool(){
@@ -146,5 +158,16 @@
   decorate();
   document.addEventListener('DOMContentLoaded',decorate);
   window.addEventListener('hashchange',decorate);
-  new MutationObserver(decorate).observe(document.documentElement,{childList:true,subtree:true,attributes:true,attributeFilter:['href']});
+  new MutationObserver(function(mutations){
+    for(var i=0;i<mutations.length;i++){
+      var m=mutations[i];
+      if(m.type==='attributes'){decorate();return;}
+      for(var j=0;j<m.addedNodes.length;j++){
+        var node=m.addedNodes[j];
+        if(node.nodeType!==1)continue;
+        if(node.matches&&node.matches('a.glass,article.glass,main,article')){decorate();return;}
+        if(node.querySelector&&node.querySelector('a.glass,article.glass,main[itemtype],article[itemtype]')){decorate();return;}
+      }
+    }
+  }).observe(document.documentElement,{childList:true,subtree:true,attributes:true,attributeFilter:['href']});
 })();
