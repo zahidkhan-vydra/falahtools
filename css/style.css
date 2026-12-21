@@ -1,5 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap');
-
 *, ::before, ::after{
   --tw-border-spacing-x: 0;
   --tw-border-spacing-y: 0;
@@ -1580,11 +1578,11 @@ video {
 body{
   background:var(--bg);
   color:var(--text);
-  font-family:'Sora',system-ui,sans-serif
+  font-family:system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif
 }
 
 .mono{
-  font-family:'IBM Plex Mono',ui-monospace,monospace
+  font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace
 }
 
 .glass{
@@ -1772,7 +1770,7 @@ input[type=range]{
   display: none;
 }
 
-/* FalahTool local pictures update */
+/* falahtool local pictures update */
 .tool-picture,
 .local-hero-picture{
   width:100%;
@@ -1818,7 +1816,7 @@ article.glass:hover .local-blog-card-picture{
   .local-blog-card-picture{height:132px;}
 }
 
-/* FalahTool real picture setting */
+/* falahtool real picture setting */
 .tool-picture,
 .local-hero-picture,
 .local-tool-card-picture,
