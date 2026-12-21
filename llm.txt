@@ -1,18 +1,18 @@
-# FalahTool
+# falahtool
 
-> FalahTool is a free online calculator and tools website with 110 tools for money, tax, loans, health, math, education, text, developer tasks, date and time, everyday calculations, and unit conversion. Tools run in the browser with instant results, formulas, worked examples, FAQs, and no sign-up.
+> falahtool is a free online calculator and tools website with 110 tools for money, tax, loans, health, math, education, text, developer tasks, date and time, everyday calculations, and unit conversion. Tools run in the browser with instant results, formulas, worked examples, FAQs, and no sign-up.
 
 Base URL: https://zahidkhan-vydra.github.io/global-money/
 
-FalahTool is made in Pakistan and built for people everywhere. Results are estimates for general information; for tax, health, banking, or legal decisions, users should also check the official source.
+falahtool is made in Pakistan and built for people everywhere. Results are estimates for general information; for tax, health, banking, or legal decisions, users should also check the official source.
 
 ## Main pages
 - [Home](https://zahidkhan-vydra.github.io/global-money/): Free online calculators and tools for everyone.
 - [All tools](https://zahidkhan-vydra.github.io/global-money/tools.html): Browse all 110 free calculators, converters, generators, and text tools.
 - [Blog guides](https://zahidkhan-vydra.github.io/global-money/blog.html): Guides and how-tos explaining formulas, examples, and common mistakes.
-- [About](https://zahidkhan-vydra.github.io/global-money/about.html): About FalahTool.
-- [FAQ](https://zahidkhan-vydra.github.io/global-money/faq.html): Frequently asked questions about FalahTool.
-- [Contact](https://zahidkhan-vydra.github.io/global-money/contact.html): Contact FalahTool.
+- [About](https://zahidkhan-vydra.github.io/global-money/about.html): About falahtool.
+- [FAQ](https://zahidkhan-vydra.github.io/global-money/faq.html): Frequently asked questions about falahtool.
+- [Contact](https://zahidkhan-vydra.github.io/global-money/contact.html): Contact falahtool.
 - [Privacy Policy](https://zahidkhan-vydra.github.io/global-money/privacy.html): Privacy policy.
 - [Terms of Use](https://zahidkhan-vydra.github.io/global-money/terms.html): Terms of use.
 - [Sitemap](https://zahidkhan-vydra.github.io/global-money/sitemap.html): HTML sitemap of every page.
