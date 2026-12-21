@@ -1823,3 +1823,9 @@ article.glass:hover .local-blog-card-picture{
 .local-blog-card-picture{
   object-position:center center;
 }
+
+/* falahtool picture loading fix */
+.local-hero-picture,
+.local-tool-card-picture,
+.local-blog-card-picture,
+.tool-picture{color:transparent;}
