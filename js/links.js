@@ -1,6 +1,6 @@
 (function(){
   var script=document.currentScript;
-  var root=new URL('../',script.src);
+  var root=(function(){var path=location.pathname;var m=path.match(/^(.*\/)(tool|blog|category)\/[^\/]+$/);if(m)return new URL(m[1],location.origin);return new URL(path.replace(/[^\/]*$/,''),location.origin);})();
   function routeFile(hash){
     var p=(hash||'').replace(/^#\/?/,'').split('/').filter(Boolean);
     if(p.length===0)return 'index.html';
@@ -57,7 +57,7 @@
 /* falahtool local pictures: one picture file for every tool, no picture links. */
 (function(){
   var script=document.currentScript;
-  var root=new URL('../',script.src);
+  var root=(function(){var path=location.pathname;var m=path.match(/^(.*\/)(tool|blog|category)\/[^\/]+$/);if(m)return new URL(m[1],location.origin);return new URL(path.replace(/[^\/]*$/,''),location.origin);})();
   var tools={"add-days":1,"age":1,"area":1,"attendance":1,"average":1,"base64":1,"bill-split":1,"binary":1,"bmi":1,"bmr":1,"body-fat":1,"break-even":1,"caesar":1,"calorie":1,"case-converter":1,"cgpa":1,"character-counter":1,"circle":1,"coin-dice":1,"color":1,"compound-interest":1,"countdown":1,"currency":1,"data-storage":1,"date-difference":1,"day-of-week":1,"debt-payoff":1,"dedupe-lines":1,"discount":1,"electricity":1,"emi":1,"energy":1,"exponent":1,"factorial":1,"final-grade":1,"find-replace":1,"fraction":1,"freelance":1,"fuel-cost":1,"gcd-lcm":1,"gpa":1,"gradient":1,"gst":1,"hashtag":1,"heart-rate":1,"hex":1,"hourly-wage":1,"html-entity":1,"ideal-weight":1,"inflation":1,"invoice":1,"json":1,"leap-year":1,"length":1,"logarithm":1,"lorem":1,"markdown":1,"marks":1,"markup":1,"morse":1,"mortgage":1,"name-picker":1,"overtime":1,"password":1,"password-strength":1,"percentage":1,"percentage-change":1,"pin":1,"pregnancy":1,"pressure":1,"prime":1,"profit-margin":1,"protein":1,"pythagorean":1,"quadratic":1,"random-number":1,"ratio":1,"reading-time":1,"rectangle":1,"retirement":1,"reverser":1,"roi":1,"simple-interest":1,"sip":1,"sleep":1,"slope":1,"slug":1,"sort-lines":1,"speed":1,"statistics":1,"tax":1,"temperature":1,"text-cleaner":1,"time-duration":1,"time-unit":1,"timezone":1,"tip":1,"triangle":1,"unix":1,"url-encode":1,"username":1,"uuid":1,"volume":1,"volume-conv":1,"water":1,"weight":1,"word-counter":1,"word-frequency":1,"work-hours":1,"zakat":1};
   var pillar={"bmi-chart-what-your-number-means":"bmi","compound-interest-how-money-grows":"compound-interest","emi-calculator-guide-loan-interest-explained":"emi","exact-age-in-years-months-and-days":"age","fiverr-vs-upwork-fee-which-is-cheaper":"freelance","gpa-calculator-guide-for-students":"gpa","gst-and-vat-explained-with-examples":"gst","how-many-words-in-a-5-minute-speech":"reading-time","how-to-calculate-percentage-fast":"percentage","how-to-make-a-strong-password":"password","pakistan-salary-tax-2026-27-guide":"tax","zakat-calculator-guide-nisab-and-2-5-percent":"zakat"};
   window.FalahLocalPictures=tools;
@@ -82,10 +82,20 @@
   function label(tool){return tool.replace(/-/g,' ');}
   function setImg(img,tool,alt,useThumb){
     var src=useThumb?thumbUrl(tool):pictureUrl(tool);
-    if(img.getAttribute('src')!==src)img.setAttribute('src',src);
+    if(img.dataset.fallbackTool!==tool&&img.getAttribute('src')!==src)img.setAttribute('src',src);
     var a=alt||(label(tool)+' picture');
     if(img.alt!==a)img.alt=a;
     img.dataset.localPicture=tool;
+    img.onerror=function(){
+      if(!img.dataset.triedThumb&&img.src.indexOf('/images/tools/')>=0){
+        img.dataset.triedThumb='1';img.dataset.fallbackTool=tool;img.src=thumbUrl(tool);
+      }else if(!img.dataset.triedHero&&img.src.indexOf('/images/thumbs/')>=0){
+        img.dataset.triedHero='1';img.dataset.fallbackTool=tool;img.src=pictureUrl(tool);
+      }else{
+        var fig=img.closest&&img.closest('figure');
+        if(fig)fig.style.display='none';else img.style.display='none';
+      }
+    };
   }
   function decorateToolCards(){
     document.querySelectorAll('a.glass.group[href]').forEach(function(a){
