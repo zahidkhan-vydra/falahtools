@@ -1,0 +1,300 @@
+# FalahTool
+
+> FalahTool is a free online calculator and tools website with 110 tools for money, tax, loans, health, math, education, text, developer tasks, date and time, everyday calculations, and unit conversion. Tools run in the browser with instant results, formulas, worked examples, FAQs, and no sign-up.
+
+Base URL: https://zahidkhan-vydra.github.io/global-money/
+
+FalahTool is made in Pakistan and built for people everywhere. Results are estimates for general information; for tax, health, banking, or legal decisions, users should also check the official source.
+
+## Main pages
+- [Home](https://zahidkhan-vydra.github.io/global-money/): Free online calculators and tools for everyone.
+- [All tools](https://zahidkhan-vydra.github.io/global-money/tools.html): Browse all 110 free calculators, converters, generators, and text tools.
+- [Blog guides](https://zahidkhan-vydra.github.io/global-money/blog.html): Guides and how-tos explaining formulas, examples, and common mistakes.
+- [About](https://zahidkhan-vydra.github.io/global-money/about.html): About FalahTool.
+- [FAQ](https://zahidkhan-vydra.github.io/global-money/faq.html): Frequently asked questions about FalahTool.
+- [Contact](https://zahidkhan-vydra.github.io/global-money/contact.html): Contact FalahTool.
+- [Privacy Policy](https://zahidkhan-vydra.github.io/global-money/privacy.html): Privacy policy.
+- [Terms of Use](https://zahidkhan-vydra.github.io/global-money/terms.html): Terms of use.
+- [Sitemap](https://zahidkhan-vydra.github.io/global-money/sitemap.html): HTML sitemap of every page.
+- [XML sitemap](https://zahidkhan-vydra.github.io/global-money/sitemap.xml): XML sitemap for search engines.
+
+## Tool categories
+- [Money calculators and tools](https://zahidkhan-vydra.github.io/global-money/category/money.html): Worried what payday will really leave you? Check your salary tax, loan payment, interest and currency here, in plain words, before you decide.
+- [Business calculators and tools](https://zahidkhan-vydra.github.io/global-money/category/business.html): Running a shop or working for yourself? Work out your discount, GST, zakat, wages and break-even point before you quote a price.
+- [Math calculators and tools](https://zahidkhan-vydra.github.io/global-money/category/math.html): Stuck on a percentage or an average? Type your numbers and get a clear answer you can check, step by step.
+- [Education calculators and tools](https://zahidkhan-vydra.github.io/global-money/category/education.html): Checking homework or waiting for results day? See your marks, GPA and geometry answers before the worry grows.
+- [Health calculators and tools](https://zahidkhan-vydra.github.io/global-money/category/health.html): Want a simple health number, not a lecture? Check your BMI, calories, water and sleep in seconds. General information, not medical advice.
+- [Text calculators and tools](https://zahidkhan-vydra.github.io/global-money/category/text.html): Writing something that has to fit? Count your words, fix the case and clean messy text before you send it.
+- [Generator calculators and tools](https://zahidkhan-vydra.github.io/global-money/category/generator.html): Need a password you can trust? Make strong passwords, PINs and codes right here on your device. Nothing is sent anywhere.
+- [Developer calculators and tools](https://zahidkhan-vydra.github.io/global-money/category/developer.html): Building or studying code? Convert hex, colours, Morse and more without opening five different sites.
+- [Date & Time calculators and tools](https://zahidkhan-vydra.github.io/global-money/category/date-and-time.html): How many days is it really? Check your exact age, days between dates, work hours and time zones in one tap.
+- [Everyday calculators and tools](https://zahidkhan-vydra.github.io/global-money/category/everyday.html): Fuel, electricity bill, attendance, splitting a bill with friends — the small daily numbers, sorted before they cost you.
+- [Converters calculators and tools](https://zahidkhan-vydra.github.io/global-money/category/converters.html): Miles, pounds, kanal, gallons — units you do not think in, turned into units you do. No guessing, no mix-ups.
+
+## Popular tools
+- [Pakistan Salary Tax](https://zahidkhan-vydra.github.io/global-money/tool/tax.html): FY 2026–27 FBR salaried slabs — monthly tax and take-home.
+- [Percentage Calculator](https://zahidkhan-vydra.github.io/global-money/tool/percentage.html): Percent of a value, and the value after adding it.
+- [BMI Calculator](https://zahidkhan-vydra.github.io/global-money/tool/bmi.html): Body mass index from weight and height, with category.
+- [EMI / Loan Calculator](https://zahidkhan-vydra.github.io/global-money/tool/emi.html): Monthly instalment, total interest and total repaid.
+- [Age Calculator](https://zahidkhan-vydra.github.io/global-money/tool/age.html): Exact age in years, months and days.
+- [Password Generator](https://zahidkhan-vydra.github.io/global-money/tool/password.html): Strong random passwords, generated on your device.
+- [Freelance Fee & PKR](https://zahidkhan-vydra.github.io/global-money/tool/freelance.html): What you keep after Fiverr, Upwork or Payoneer fees, in rupees.
+- [Word Counter](https://zahidkhan-vydra.github.io/global-money/tool/word-counter.html): Words, sentences, paragraphs and reading time.
+- [Currency Converter](https://zahidkhan-vydra.github.io/global-money/tool/currency.html): USD, PKR, EUR, GBP, INR, AED and more at indicative rates.
+- [Zakat Calculator](https://zahidkhan-vydra.github.io/global-money/tool/zakat.html): 2.5% of zakatable wealth above the nisab threshold.
+
+## Money tools
+- [Compound Interest](https://zahidkhan-vydra.github.io/global-money/tool/compound-interest.html): Growth when interest earns interest over time.
+- [Currency Converter](https://zahidkhan-vydra.github.io/global-money/tool/currency.html): USD, PKR, EUR, GBP, INR, AED and more at indicative rates.
+- [EMI / Loan Calculator](https://zahidkhan-vydra.github.io/global-money/tool/emi.html): Monthly instalment, total interest and total repaid.
+- [Freelance Fee & PKR](https://zahidkhan-vydra.github.io/global-money/tool/freelance.html): What you keep after Fiverr, Upwork or Payoneer fees, in rupees.
+- [Mortgage Calculator](https://zahidkhan-vydra.github.io/global-money/tool/mortgage.html): Home-loan payment from price, down payment, rate and term.
+- [Pakistan Salary Tax](https://zahidkhan-vydra.github.io/global-money/tool/tax.html): FY 2026–27 FBR salaried slabs — monthly tax and take-home.
+- [Profit Margin](https://zahidkhan-vydra.github.io/global-money/tool/profit-margin.html): Gross margin and markup from revenue and cost.
+- [ROI Calculator](https://zahidkhan-vydra.github.io/global-money/tool/roi.html): Return on investment from cost and final value.
+- [Simple Interest](https://zahidkhan-vydra.github.io/global-money/tool/simple-interest.html): Interest on a principal at a fixed yearly rate.
+- [SIP Investment](https://zahidkhan-vydra.github.io/global-money/tool/sip.html): Future value of a fixed monthly investment.
+
+## Business tools
+- [Break-Even Point](https://zahidkhan-vydra.github.io/global-money/tool/break-even.html): Units you must sell to cover fixed and variable costs.
+- [Debt Payoff](https://zahidkhan-vydra.github.io/global-money/tool/debt-payoff.html): How long a fixed monthly payment takes to clear a debt.
+- [Discount Calculator](https://zahidkhan-vydra.github.io/global-money/tool/discount.html): Sale price and savings from a percentage discount.
+- [GST / VAT Calculator](https://zahidkhan-vydra.github.io/global-money/tool/gst.html): Add tax to a price, or extract tax already included.
+- [Hourly Wage to Salary](https://zahidkhan-vydra.github.io/global-money/tool/hourly-wage.html): Turn an hourly rate into weekly, monthly and yearly pay.
+- [Inflation Calculator](https://zahidkhan-vydra.github.io/global-money/tool/inflation.html): What money will be worth after years of inflation.
+- [Overtime Pay](https://zahidkhan-vydra.github.io/global-money/tool/overtime.html): Regular plus overtime pay for a work period.
+- [Retirement Savings](https://zahidkhan-vydra.github.io/global-money/tool/retirement.html): Project savings from a starting amount plus monthly deposits.
+- [Tip Calculator](https://zahidkhan-vydra.github.io/global-money/tool/tip.html): Tip amount and per-person split for a bill.
+- [Zakat Calculator](https://zahidkhan-vydra.github.io/global-money/tool/zakat.html): 2.5% of zakatable wealth above the nisab threshold.
+
+## Math tools
+- [Average Calculator](https://zahidkhan-vydra.github.io/global-money/tool/average.html): Mean of a list of numbers.
+- [Exponent / Power](https://zahidkhan-vydra.github.io/global-money/tool/exponent.html): Raise a base to any power, with square and cube roots.
+- [Factorial Calculator](https://zahidkhan-vydra.github.io/global-money/tool/factorial.html): n! — product of all whole numbers up to n.
+- [Fraction Calculator](https://zahidkhan-vydra.github.io/global-money/tool/fraction.html): Add, subtract, multiply or divide two fractions.
+- [Logarithm Calculator](https://zahidkhan-vydra.github.io/global-money/tool/logarithm.html): Log of a number in any base, plus ln and log10.
+- [Percentage Calculator](https://zahidkhan-vydra.github.io/global-money/tool/percentage.html): Percent of a value, and the value after adding it.
+- [Percentage Change](https://zahidkhan-vydra.github.io/global-money/tool/percentage-change.html): Increase or decrease between two values.
+- [Prime Number Checker](https://zahidkhan-vydra.github.io/global-money/tool/prime.html): Check if a number is prime and find the next one.
+- [Ratio Calculator](https://zahidkhan-vydra.github.io/global-money/tool/ratio.html): Simplify a ratio and split an amount in that ratio.
+- [Statistics: Mean Median Mode](https://zahidkhan-vydra.github.io/global-money/tool/statistics.html): Mean, median, mode, range and standard deviation.
+
+## Education tools
+- [Circle Area & Circumference](https://zahidkhan-vydra.github.io/global-money/tool/circle.html): Area, circumference and diameter from radius.
+- [GCD & LCM](https://zahidkhan-vydra.github.io/global-money/tool/gcd-lcm.html): Greatest common divisor and least common multiple.
+- [GPA Calculator](https://zahidkhan-vydra.github.io/global-money/tool/gpa.html): Weighted GPA from grade points and credit hours.
+- [Marks Percentage](https://zahidkhan-vydra.github.io/global-money/tool/marks.html): Percentage and grade from marks obtained.
+- [Pythagorean Theorem](https://zahidkhan-vydra.github.io/global-money/tool/pythagorean.html): Hypotenuse and angles of a right triangle.
+- [Quadratic Equation Solver](https://zahidkhan-vydra.github.io/global-money/tool/quadratic.html): Solve ax² + bx + c = 0.
+- [Rectangle Area & Perimeter](https://zahidkhan-vydra.github.io/global-money/tool/rectangle.html): Area, perimeter and diagonal of a rectangle.
+- [Slope Calculator](https://zahidkhan-vydra.github.io/global-money/tool/slope.html): Slope, distance and midpoint between two points.
+- [Triangle Area & Perimeter](https://zahidkhan-vydra.github.io/global-money/tool/triangle.html): Area from base and height; perimeter from three sides.
+- [Volume Calculator](https://zahidkhan-vydra.github.io/global-money/tool/volume.html): Volume of a box, cylinder or sphere.
+
+## Health tools
+- [BMI Calculator](https://zahidkhan-vydra.github.io/global-money/tool/bmi.html): Body mass index from weight and height, with category.
+- [BMR Calculator](https://zahidkhan-vydra.github.io/global-money/tool/bmr.html): Calories your body burns at complete rest (Mifflin–St Jeor).
+- [Body Fat Percentage](https://zahidkhan-vydra.github.io/global-money/tool/body-fat.html): Estimate from BMI, age and sex (Deurenberg).
+- [Calorie / TDEE Calculator](https://zahidkhan-vydra.github.io/global-money/tool/calorie.html): Daily calories to maintain, lose or gain weight.
+- [Heart Rate Zones](https://zahidkhan-vydra.github.io/global-money/tool/heart-rate.html): Max heart rate and training zones from age.
+- [Ideal Weight](https://zahidkhan-vydra.github.io/global-money/tool/ideal-weight.html): Devine formula ideal weight plus healthy BMI range.
+- [Pregnancy Due Date](https://zahidkhan-vydra.github.io/global-money/tool/pregnancy.html): Estimated due date from the first day of the last period.
+- [Protein & Macro Calculator](https://zahidkhan-vydra.github.io/global-money/tool/protein.html): Daily protein, carbs and fat targets for your goal.
+- [Sleep Calculator](https://zahidkhan-vydra.github.io/global-money/tool/sleep.html): Bedtimes that line up with 90-minute sleep cycles.
+- [Water Intake](https://zahidkhan-vydra.github.io/global-money/tool/water.html): Daily water based on body weight and exercise.
+
+## Text tools
+- [Case Converter](https://zahidkhan-vydra.github.io/global-money/tool/case-converter.html): UPPERCASE, lowercase, Title Case, Sentence case and more.
+- [Character Counter](https://zahidkhan-vydra.github.io/global-money/tool/character-counter.html): Characters with and without spaces, lines and bytes.
+- [Duplicate Line Remover](https://zahidkhan-vydra.github.io/global-money/tool/dedupe-lines.html): Remove repeated lines, keeping the first of each.
+- [Find and Replace Text](https://zahidkhan-vydra.github.io/global-money/tool/find-replace.html): Replace every occurrence of a word or phrase.
+- [Lorem Ipsum Generator](https://zahidkhan-vydra.github.io/global-money/tool/lorem.html): Placeholder paragraphs for designs and drafts.
+- [Slug Generator](https://zahidkhan-vydra.github.io/global-money/tool/slug.html): Turn a title into a clean URL slug.
+- [Sort Lines Alphabetically](https://zahidkhan-vydra.github.io/global-money/tool/sort-lines.html): Sort lines A–Z or Z–A, or by length.
+- [Text Cleaner](https://zahidkhan-vydra.github.io/global-money/tool/text-cleaner.html): Remove extra spaces, blank lines and trim every line.
+- [Text Reverser](https://zahidkhan-vydra.github.io/global-money/tool/reverser.html): Reverse text by character, word or line.
+- [Word Counter](https://zahidkhan-vydra.github.io/global-money/tool/word-counter.html): Words, sentences, paragraphs and reading time.
+
+## Generator tools
+- [Base64 Encode / Decode](https://zahidkhan-vydra.github.io/global-money/tool/base64.html): Encode text to Base64 or decode it back.
+- [Hashtag Generator](https://zahidkhan-vydra.github.io/global-money/tool/hashtag.html): Hashtags from a phrase or topic.
+- [HTML Entity Encode / Decode](https://zahidkhan-vydra.github.io/global-money/tool/html-entity.html): Escape , &, quotes for HTML, or unescape them.
+- [JSON Formatter](https://zahidkhan-vydra.github.io/global-money/tool/json.html): Pretty-print and validate JSON.
+- [Password Generator](https://zahidkhan-vydra.github.io/global-money/tool/password.html): Strong random passwords, generated on your device.
+- [PIN Generator](https://zahidkhan-vydra.github.io/global-money/tool/pin.html): Random numeric PIN of any length.
+- [Random Number Generator](https://zahidkhan-vydra.github.io/global-money/tool/random-number.html): Random whole numbers in any range.
+- [URL Encode / Decode](https://zahidkhan-vydra.github.io/global-money/tool/url-encode.html): Percent-encode text for URLs, or decode it.
+- [Username Generator](https://zahidkhan-vydra.github.io/global-money/tool/username.html): Username ideas from a word you like.
+- [UUID Generator](https://zahidkhan-vydra.github.io/global-money/tool/uuid.html): Random version-4 style UUIDs.
+
+## Developer tools
+- [Binary Converter](https://zahidkhan-vydra.github.io/global-money/tool/binary.html): Decimal, binary and text conversion.
+- [Caesar Cipher](https://zahidkhan-vydra.github.io/global-money/tool/caesar.html): Shift letters by a key to encode or decode a message.
+- [Color HEX / RGB / HSL](https://zahidkhan-vydra.github.io/global-money/tool/color.html): Convert a hex color to RGB and HSL with a preview.
+- [CSS Gradient Generator](https://zahidkhan-vydra.github.io/global-money/tool/gradient.html): CSS code for a two-color linear gradient.
+- [Hex Converter](https://zahidkhan-vydra.github.io/global-money/tool/hex.html): Decimal, hexadecimal and text conversion.
+- [Markdown to HTML](https://zahidkhan-vydra.github.io/global-money/tool/markdown.html): Convert headings, bold, italic, links and lists to HTML.
+- [Morse Code Translator](https://zahidkhan-vydra.github.io/global-money/tool/morse.html): Text to Morse code, or Morse back to text.
+- [Password Strength Checker](https://zahidkhan-vydra.github.io/global-money/tool/password-strength.html): Score a password by length and character variety.
+- [Reading Time Calculator](https://zahidkhan-vydra.github.io/global-money/tool/reading-time.html): Time to read or speak a piece of text.
+- [Word Frequency Counter](https://zahidkhan-vydra.github.io/global-money/tool/word-frequency.html): Most repeated words in a block of text.
+
+## Date & Time tools
+- [Add / Subtract Days](https://zahidkhan-vydra.github.io/global-money/tool/add-days.html): Find the date a number of days before or after.
+- [Age Calculator](https://zahidkhan-vydra.github.io/global-money/tool/age.html): Exact age in years, months and days.
+- [Countdown to Date](https://zahidkhan-vydra.github.io/global-money/tool/countdown.html): Days left until a future date or event.
+- [Date Difference](https://zahidkhan-vydra.github.io/global-money/tool/date-difference.html): Days, weeks and months between two dates.
+- [Day of Week Finder](https://zahidkhan-vydra.github.io/global-money/tool/day-of-week.html): Which weekday any date falls on.
+- [Leap Year Checker](https://zahidkhan-vydra.github.io/global-money/tool/leap-year.html): Is a year a leap year? When are the next ones?
+- [Time Duration](https://zahidkhan-vydra.github.io/global-money/tool/time-duration.html): Hours and minutes between two times.
+- [Time Zone Converter](https://zahidkhan-vydra.github.io/global-money/tool/timezone.html): Convert a time between UTC offsets.
+- [Unix Timestamp Converter](https://zahidkhan-vydra.github.io/global-money/tool/unix.html): Convert a Unix timestamp to a readable date.
+- [Work Hours Calculator](https://zahidkhan-vydra.github.io/global-money/tool/work-hours.html): Weekly hours and pay from daily start and end times.
+
+## Everyday tools
+- [Attendance Percentage](https://zahidkhan-vydra.github.io/global-money/tool/attendance.html): Attendance % and classes needed to hit your target.
+- [Bill Split](https://zahidkhan-vydra.github.io/global-money/tool/bill-split.html): Split a bill with tip equally between friends.
+- [CGPA to Percentage](https://zahidkhan-vydra.github.io/global-money/tool/cgpa.html): Convert CGPA (4.0 scale) to an approximate percentage.
+- [Coin Flip & Dice Roller](https://zahidkhan-vydra.github.io/global-money/tool/coin-dice.html): Flip a coin or roll dice — fair and instant.
+- [Electricity Bill](https://zahidkhan-vydra.github.io/global-money/tool/electricity.html): Bill from units used, rate, fixed charges and tax.
+- [Final Grade Needed](https://zahidkhan-vydra.github.io/global-money/tool/final-grade.html): Score you need on the final to reach a target grade.
+- [Fuel Cost Calculator](https://zahidkhan-vydra.github.io/global-money/tool/fuel-cost.html): Trip fuel needed and cost from distance and mileage.
+- [Invoice Total](https://zahidkhan-vydra.github.io/global-money/tool/invoice.html): Invoice total with quantity, discount and tax.
+- [Markup Calculator](https://zahidkhan-vydra.github.io/global-money/tool/markup.html): Selling price from cost and markup percentage.
+- [Random Name Picker](https://zahidkhan-vydra.github.io/global-money/tool/name-picker.html): Pick a random winner from a list of names.
+
+## Converters tools
+- [Area Converter](https://zahidkhan-vydra.github.io/global-money/tool/area.html): Convert instantly with the free Area Converter: Sq. metres, sq. feet, acres, kanal and marla. Formula, worked example and FAQs included.
+- [Data Storage Converter](https://zahidkhan-vydra.github.io/global-money/tool/data-storage.html): Convert instantly with the free Data Storage Converter: Bytes, KB, MB, GB and TB (1024-based). Formula, worked example and FAQs included.
+- [Energy Converter](https://zahidkhan-vydra.github.io/global-money/tool/energy.html): Convert instantly with the free Energy Converter: Joules, calories, kilowatt-hours and BTU. Formula, worked example and FAQs included.
+- [Length Converter](https://zahidkhan-vydra.github.io/global-money/tool/length.html): Convert instantly with the free Length Converter: Metres, kilometres, miles, feet, inches and more. Formula, worked example and FAQs included.
+- [Pressure Converter](https://zahidkhan-vydra.github.io/global-money/tool/pressure.html): Convert instantly with the free Pressure Converter: Pascal, bar, psi, atmospheres and mmHg. Formula, worked example and FAQs included.
+- [Speed Converter](https://zahidkhan-vydra.github.io/global-money/tool/speed.html): Convert instantly with the free Speed Converter: km/h, mph, metres per second and knots. Formula, worked example and FAQs included.
+- [Temperature Converter](https://zahidkhan-vydra.github.io/global-money/tool/temperature.html): Celsius, Fahrenheit and Kelvin.
+- [Time Unit Converter](https://zahidkhan-vydra.github.io/global-money/tool/time-unit.html): Convert instantly with the free Time Unit Converter: Seconds, minutes, hours, days, weeks and years. Formula, worked example and FAQs included.
+- [Volume Converter](https://zahidkhan-vydra.github.io/global-money/tool/volume-conv.html): Convert instantly with the free Volume Converter: Litres, millilitres, gallons, cups and cubic metres. Formula, worked example and FAQs included.
+- [Weight Converter](https://zahidkhan-vydra.github.io/global-money/tool/weight.html): Convert instantly with the free Weight Converter: Kilograms, grams, pounds, ounces, tonnes and maund. Formula, worked example and FAQs included.
+
+## Blog guides
+- [Add / Subtract Days Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/add-days-guide.html): Learn how the Add / Subtract Days works and when to use it. Find the date a number of days before or after. Worked example, common mistakes and FAQs included.
+- [Age Calculator Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/age-guide.html): Learn how the Age Calculator works and when to use it. Exact age in years, months and days. Worked example, common mistakes and FAQs included.
+- [Area Converter Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/area-guide.html): Learn how the Area Converter works and when to use it. Sq. metres, sq. feet, acres, kanal and marla. Worked example, common mistakes and FAQs included.
+- [Attendance Percentage Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/attendance-guide.html): Learn how the Attendance Percentage works and when to use it. Attendance % and classes needed to hit your target. Worked example, common mistakes and FAQs…
+- [Average Calculator Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/average-guide.html): Learn how the Average Calculator works and when to use it. Mean of a list of numbers. Worked example, common mistakes and FAQs included.
+- [Base64 Encode / Decode Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/base64-guide.html): Learn how the Base64 Encode / Decode works and when to use it. Encode text to Base64 or decode it back. Worked example, common mistakes and FAQs included.
+- [Bill Split Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/bill-split-guide.html): Learn how the Bill Split works and when to use it. Split a bill with tip equally between friends. Worked example, common mistakes and FAQs included.
+- [Binary Converter Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/binary-guide.html): Learn how the Binary Converter works and when to use it. Decimal, binary and text conversion. Worked example, common mistakes and FAQs included.
+- [How to Calculate BMI - Formula, Chart and Examples](https://zahidkhan-vydra.github.io/global-money/blog/bmi-chart-what-your-number-means.html): Body Mass Index divides your weight in kilograms by your height in metres squared. A BMI between 18.5 and 24.9 is classed as the healthy range, 25–29.9 as…
+- [BMI Calculator Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/bmi-guide.html): Learn how the BMI Calculator works and when to use it. Body mass index from weight and height, with category. Worked example, common mistakes and FAQs included.
+- [BMR Calculator Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/bmr-guide.html): Learn how the BMR Calculator works and when to use it. Calories your body burns at complete rest (Mifflin–St Jeor). Worked example, common mistakes and FAQs…
+- [Body Fat Percentage Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/body-fat-guide.html): Learn how the Body Fat Percentage works and when to use it. Estimate from BMI, age and sex (Deurenberg). Worked example, common mistakes and FAQs included.
+- [Break-Even Point Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/break-even-guide.html): Learn how the Break-Even Point works and when to use it. Units you must sell to cover fixed and variable costs. Worked example, common mistakes and FAQs…
+- [Caesar Cipher Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/caesar-guide.html): Learn how the Caesar Cipher works and when to use it. Shift letters by a key to encode or decode a message. Worked example, common mistakes and FAQs included.
+- [Calorie / TDEE Calculator Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/calorie-guide.html): Learn how the Calorie / TDEE Calculator works and when to use it. Daily calories to maintain, lose or gain weight. Worked example, common mistakes and FAQs…
+- [Case Converter Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/case-converter-guide.html): Learn how the Case Converter works and when to use it. UPPERCASE, lowercase, Title Case, Sentence case and more. Worked example, common mistakes and FAQs…
+- [CGPA to Percentage Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/cgpa-guide.html): Learn how the CGPA to Percentage works and when to use it. Convert CGPA (4.0 scale) to an approximate percentage. Worked example, common mistakes and FAQs…
+- [Character Counter Guide: Characters, Lines and Bytes](https://zahidkhan-vydra.github.io/global-money/blog/character-counter-guide.html): Learn how the Character Counter works and when to use it. Characters with and without spaces, lines and bytes. Worked example, common mistakes and FAQs…
+- [Circle Area & Circumference Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/circle-guide.html): Learn how the Circle Area & Circumference works and when to use it. Area, circumference and diameter from radius. Worked example, common mistakes and FAQs…
+- [Coin Flip & Dice Roller Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/coin-dice-guide.html): Learn how the Coin Flip & Dice Roller works and when to use it. Flip a coin or roll dice — fair and instant. Worked example, common mistakes and FAQs included.
+- [Color HEX / RGB / HSL Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/color-guide.html): Learn how the Color HEX / RGB / HSL works and when to use it. Convert a hex color to RGB and HSL with a preview. Worked example, common mistakes and FAQs…
+- [Compound Interest Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/compound-interest-guide.html): Learn how the Compound Interest works and when to use it. Growth when interest earns interest over time. Worked example, common mistakes and FAQs included.
+- [Compound Interest - How Money Grows Over Time](https://zahidkhan-vydra.github.io/global-money/blog/compound-interest-how-money-grows.html): Compound interest means earning interest on your interest. Rs. 100,000 at 10% for 10 years becomes about Rs. 259,374 with yearly compounding — far more than…
+- [Countdown to Date Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/countdown-guide.html): Learn how the Countdown to Date works and when to use it. Days left until a future date or event. Worked example, common mistakes and FAQs included.
+- [Currency Converter Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/currency-guide.html): Learn how the Currency Converter works and when to use it. USD, PKR, EUR, GBP, INR, AED and more at indicative rates. Worked example, common mistakes and FAQs…
+- [Data Storage Converter Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/data-storage-guide.html): Learn how the Data Storage Converter works and when to use it. Bytes, KB, MB, GB and TB (1024-based). Worked example, common mistakes and FAQs included.
+- [Date Difference Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/date-difference-guide.html): Learn how the Date Difference works and when to use it. Days, weeks and months between two dates. Worked example, common mistakes and FAQs included.
+- [Day of Week Finder Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/day-of-week-guide.html): Learn how the Day of Week Finder works and when to use it. Which weekday any date falls on. Worked example, common mistakes and FAQs included.
+- [Debt Payoff Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/debt-payoff-guide.html): Learn how the Debt Payoff works and when to use it. How long a fixed monthly payment takes to clear a debt. Worked example, common mistakes and FAQs included.
+- [Duplicate Line Remover Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/dedupe-lines-guide.html): Learn how the Duplicate Line Remover works and when to use it. Remove repeated lines, keeping the first of each. Worked example, common mistakes and FAQs…
+- [Discount Calculator Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/discount-guide.html): Learn how the Discount Calculator works and when to use it. Sale price and savings from a percentage discount. Worked example, common mistakes and FAQs…
+- [Electricity Bill Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/electricity-guide.html): Learn how the Electricity Bill works and when to use it. Bill from units used, rate, fixed charges and tax. Worked example, common mistakes and FAQs included.
+- [EMI Calculator Guide - Loan Interest Explained](https://zahidkhan-vydra.github.io/global-money/blog/emi-calculator-guide-loan-interest-explained.html): EMI — the equal monthly instalment — is how most loans are repaid. The instalment stays fixed, but early payments are mostly interest and later ones mostly…
+- [EMI / Loan Calculator Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/emi-guide.html): Learn how the EMI / Loan Calculator works and when to use it. Monthly instalment, total interest and total repaid. Worked example, common mistakes and FAQs…
+- [Energy Converter Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/energy-guide.html): Learn how the Energy Converter works and when to use it. Joules, calories, kilowatt-hours and BTU. Worked example, common mistakes and FAQs included.
+- [Exact Age Calculator - Years, Months and Days](https://zahidkhan-vydra.github.io/global-money/blog/exact-age-in-years-months-and-days.html): Your exact age is more than this year minus your birth year. Someone born on 15 January 2000 is 26 years, 10 months and some days old in December 2026 — the…
+- [Exponent / Power Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/exponent-guide.html): Learn how the Exponent / Power works and when to use it. Raise a base to any power, with square and cube roots. Worked example, common mistakes and FAQs…
+- [Factorial Calculator Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/factorial-guide.html): Learn how the Factorial Calculator works and when to use it. n! — product of all whole numbers up to n. Worked example, common mistakes and FAQs included.
+- [Final Grade Needed Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/final-grade-guide.html): Learn how the Final Grade Needed works and when to use it. Score you need on the final to reach a target grade. Worked example, common mistakes and FAQs…
+- [Find and Replace Text Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/find-replace-guide.html): Learn how the Find and Replace Text works and when to use it. Replace every occurrence of a word or phrase. Worked example, common mistakes and FAQs included.
+- [Fiverr vs Upwork Fees - Which One Costs Less](https://zahidkhan-vydra.github.io/global-money/blog/fiverr-vs-upwork-fee-which-is-cheaper.html): A $500 project does not put $500 in your pocket. Fiverr keeps 20% of every order, Upwork charges 10% on most contracts, and withdrawal fees take a second…
+- [Fraction Calculator Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/fraction-guide.html): Learn how the Fraction Calculator works and when to use it. Add, subtract, multiply or divide two fractions. Worked example, common mistakes and FAQs included.
+- [Freelance Fee & PKR Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/freelance-guide.html): Learn how the Freelance Fee & PKR works and when to use it. What you keep after Fiverr, Upwork or Payoneer fees, in rupees. Worked example, common mistakes…
+- [Fuel Cost Calculator Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/fuel-cost-guide.html): Learn how the Fuel Cost Calculator works and when to use it. Trip fuel needed and cost from distance and mileage. Worked example, common mistakes and FAQs…
+- [GCD & LCM Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/gcd-lcm-guide.html): Learn how the GCD & LCM works and when to use it. Greatest common divisor and least common multiple. Worked example, common mistakes and FAQs included.
+- [GPA Calculator Guide - Credits and Grade Points](https://zahidkhan-vydra.github.io/global-money/blog/gpa-calculator-guide-for-students.html): GPA is a weighted average: each course's grade points are multiplied by its credit hours, added up, then divided by total credit hours. A 4-credit A moves…
+- [GPA Calculator Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/gpa-guide.html): Learn how the GPA Calculator works and when to use it. Weighted GPA from grade points and credit hours. Worked example, common mistakes and FAQs included.
+- [CSS Gradient Generator Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/gradient-guide.html): Learn how the CSS Gradient Generator works and when to use it. CSS code for a two-color linear gradient. Worked example, common mistakes and FAQs included.
+- [GST and VAT Explained - Add or Remove Tax](https://zahidkhan-vydra.github.io/global-money/blog/gst-and-vat-explained-with-examples.html): GST and VAT are consumption taxes added to prices — 18% is a common rate in Pakistan and India. Adding tax is easy; extracting tax already included in a price…
+- [GST / VAT Calculator Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/gst-guide.html): Learn how the GST / VAT Calculator works and when to use it. Add tax to a price, or extract tax already included. Worked example, common mistakes and FAQs…
+- [Hashtag Generator Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/hashtag-guide.html): Learn how the Hashtag Generator works and when to use it. Hashtags from a phrase or topic. Worked example, common mistakes and FAQs included.
+- [Heart Rate Zones Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/heart-rate-guide.html): Learn how the Heart Rate Zones works and when to use it. Max heart rate and training zones from age. Worked example, common mistakes and FAQs included.
+- [Hex Converter Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/hex-guide.html): Learn how the Hex Converter works and when to use it. Decimal, hexadecimal and text conversion. Worked example, common mistakes and FAQs included.
+- [Hourly Wage to Salary Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/hourly-wage-guide.html): Learn how the Hourly Wage to Salary works and when to use it. Turn an hourly rate into weekly, monthly and yearly pay. Worked example, common mistakes and…
+- [How Many Words in a 5 Minute Speech?](https://zahidkhan-vydra.github.io/global-money/blog/how-many-words-in-a-5-minute-speech.html): A comfortable speaking pace is about 130 words per minute, so a 5 minute speech needs roughly 650 words. Reading silently is faster, around 200–250 words per…
+- [How to Calculate Percentage - Formula and Examples](https://zahidkhan-vydra.github.io/global-money/blog/how-to-calculate-percentage-fast.html): Percentages appear in discounts, marks, tax and tips, yet most people reach for a calculator slowly. The fast method is one idea: a percentage is just a…
+- [How to Make a Strong Password - Length and Safety](https://zahidkhan-vydra.github.io/global-money/blog/how-to-make-a-strong-password.html): Length beats cleverness. A random 16-character password with mixed case, numbers and symbols would take attackers an impractical time to guess, while…
+- [HTML Entity Encode / Decode Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/html-entity-guide.html): Learn how the HTML Entity Encode / Decode works and when to use it. Escape , &, quotes for HTML, or unescape them. Worked example, common mistakes and…
+- [Ideal Weight Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/ideal-weight-guide.html): Learn how the Ideal Weight works and when to use it. Devine formula ideal weight plus healthy BMI range. Worked example, common mistakes and FAQs included.
+- [Inflation Calculator Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/inflation-guide.html): Learn how the Inflation Calculator works and when to use it. What money will be worth after years of inflation. Worked example, common mistakes and FAQs…
+- [Invoice Total Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/invoice-guide.html): Learn how the Invoice Total works and when to use it. Invoice total with quantity, discount and tax. Worked example, common mistakes and FAQs included.
+- [JSON Formatter Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/json-guide.html): Learn how the JSON Formatter works and when to use it. Pretty-print and validate JSON. Worked example, common mistakes and FAQs included.
+- [Leap Year Checker Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/leap-year-guide.html): Learn how the Leap Year Checker works and when to use it. Is a year a leap year? When are the next ones? Worked example, common mistakes and FAQs included.
+- [Length Converter Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/length-guide.html): Learn how the Length Converter works and when to use it. Metres, kilometres, miles, feet, inches and more. Worked example, common mistakes and FAQs included.
+- [Logarithm Calculator Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/logarithm-guide.html): Learn how the Logarithm Calculator works and when to use it. Log of a number in any base, plus ln and log10. Worked example, common mistakes and FAQs included.
+- [Lorem Ipsum Generator Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/lorem-guide.html): Learn how the Lorem Ipsum Generator works and when to use it. Placeholder paragraphs for designs and drafts. Worked example, common mistakes and FAQs included.
+- [Markdown to HTML Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/markdown-guide.html): Learn how the Markdown to HTML works and when to use it. Convert headings, bold, italic, links and lists to HTML. Worked example, common mistakes and FAQs…
+- [Marks Percentage Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/marks-guide.html): Learn how the Marks Percentage works and when to use it. Percentage and grade from marks obtained. Worked example, common mistakes and FAQs included.
+- [Markup Calculator Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/markup-guide.html): Learn how the Markup Calculator works and when to use it. Selling price from cost and markup percentage. Worked example, common mistakes and FAQs included.
+- [Morse Code Translator Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/morse-guide.html): Learn how the Morse Code Translator works and when to use it. Text to Morse code, or Morse back to text. Worked example, common mistakes and FAQs included.
+- [Mortgage Calculator Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/mortgage-guide.html): Learn how the Mortgage Calculator works and when to use it. Home-loan payment from price, down payment, rate and term. Worked example, common mistakes and…
+- [Random Name Picker Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/name-picker-guide.html): Learn how the Random Name Picker works and when to use it. Pick a random winner from a list of names. Worked example, common mistakes and FAQs included.
+- [Overtime Pay Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/overtime-guide.html): Learn how the Overtime Pay works and when to use it. Regular plus overtime pay for a work period. Worked example, common mistakes and FAQs included.
+- [Pakistan Salary Tax 2026-27 - Slabs and Examples](https://zahidkhan-vydra.github.io/global-money/blog/pakistan-salary-tax-2026-27-guide.html): If you earn a salary in Pakistan, your employer deducts income tax every month using the FBR salaried slabs. This guide explains how those slabs work for FY…
+- [Password Generator Guide: How to Make a Strong Password](https://zahidkhan-vydra.github.io/global-money/blog/password-guide.html): Learn how the Password Generator works and when to use it. Strong random passwords, generated on your device. Worked example, common mistakes and FAQs included.
+- [Password Strength Checker Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/password-strength-guide.html): Learn how the Password Strength Checker works and when to use it. Score a password by length and character variety. Worked example, common mistakes and FAQs…
+- [Percentage Change Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/percentage-change-guide.html): Learn how the Percentage Change works and when to use it. Increase or decrease between two values. Worked example, common mistakes and FAQs included.
+- [Percentage Calculator Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/percentage-guide.html): Learn how the Percentage Calculator works and when to use it. Percent of a value, and the value after adding it. Worked example, common mistakes and FAQs…
+- [PIN Generator Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/pin-guide.html): Learn how the PIN Generator works and when to use it. Random numeric PIN of any length. Worked example, common mistakes and FAQs included.
+- [Pregnancy Due Date Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/pregnancy-guide.html): Learn how the Pregnancy Due Date works and when to use it. Estimated due date from the first day of the last period. Worked example, common mistakes and FAQs…
+- [Pressure Converter Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/pressure-guide.html): Learn how the Pressure Converter works and when to use it. Pascal, bar, psi, atmospheres and mmHg. Worked example, common mistakes and FAQs included.
+- [Prime Number Checker Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/prime-guide.html): Learn how the Prime Number Checker works and when to use it. Check if a number is prime and find the next one. Worked example, common mistakes and FAQs…
+- [Profit Margin Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/profit-margin-guide.html): Learn how the Profit Margin works and when to use it. Gross margin and markup from revenue and cost. Worked example, common mistakes and FAQs included.
+- [Protein & Macro Calculator Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/protein-guide.html): Learn how the Protein & Macro Calculator works and when to use it. Daily protein, carbs and fat targets for your goal. Worked example, common mistakes and…
+- [Pythagorean Theorem Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/pythagorean-guide.html): Learn how the Pythagorean Theorem works and when to use it. Hypotenuse and angles of a right triangle. Worked example, common mistakes and FAQs included.
+- [Quadratic Equation Solver Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/quadratic-guide.html): Learn how the Quadratic Equation Solver works and when to use it. Solve ax² + bx + c = 0. Worked example, common mistakes and FAQs included.
+- [Random Number Generator Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/random-number-guide.html): Learn how the Random Number Generator works and when to use it. Random whole numbers in any range. Worked example, common mistakes and FAQs included.
+- [Ratio Calculator Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/ratio-guide.html): Learn how the Ratio Calculator works and when to use it. Simplify a ratio and split an amount in that ratio. Worked example, common mistakes and FAQs included.
+- [Reading Time Calculator Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/reading-time-guide.html): Learn how the Reading Time Calculator works and when to use it. Time to read or speak a piece of text. Worked example, common mistakes and FAQs included.
+- [Rectangle Area & Perimeter Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/rectangle-guide.html): Learn how the Rectangle Area & Perimeter works and when to use it. Area, perimeter and diagonal of a rectangle. Worked example, common mistakes and FAQs…
+- [Retirement Savings Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/retirement-guide.html): Learn how the Retirement Savings works and when to use it. Project savings from a starting amount plus monthly deposits. Worked example, common mistakes and…
+- [Text Reverser Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/reverser-guide.html): Learn how the Text Reverser works and when to use it. Reverse text by character, word or line. Worked example, common mistakes and FAQs included.
+- [ROI Calculator Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/roi-guide.html): Learn how the ROI Calculator works and when to use it. Return on investment from cost and final value. Worked example, common mistakes and FAQs included.
+- [Simple Interest Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/simple-interest-guide.html): Learn how the Simple Interest works and when to use it. Interest on a principal at a fixed yearly rate. Worked example, common mistakes and FAQs included.
+- [SIP Investment Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/sip-guide.html): Learn how the SIP Investment works and when to use it. Future value of a fixed monthly investment. Worked example, common mistakes and FAQs included.
+- [Sleep Calculator Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/sleep-guide.html): Learn how the Sleep Calculator works and when to use it. Bedtimes that line up with 90-minute sleep cycles. Worked example, common mistakes and FAQs included.
+- [Slope Calculator Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/slope-guide.html): Learn how the Slope Calculator works and when to use it. Slope, distance and midpoint between two points. Worked example, common mistakes and FAQs included.
+- [Slug Generator Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/slug-guide.html): Learn how the Slug Generator works and when to use it. Turn a title into a clean URL slug. Worked example, common mistakes and FAQs included.
+- [Sort Lines Alphabetically Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/sort-lines-guide.html): Learn how the Sort Lines Alphabetically works and when to use it. Sort lines A–Z or Z–A, or by length. Worked example, common mistakes and FAQs included.
+- [Speed Converter Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/speed-guide.html): Learn how the Speed Converter works and when to use it. km/h, mph, metres per second and knots. Worked example, common mistakes and FAQs included.
+- [Statistics Guide - Mean, Median & Mode](https://zahidkhan-vydra.github.io/global-money/blog/statistics-guide.html): Learn how the Statistics: Mean Median Mode works and when to use it. Mean, median, mode, range and standard deviation. Worked example, common mistakes and…
+- [Pakistan Salary Tax Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/tax-guide.html): Learn how the Pakistan Salary Tax works and when to use it. FY 2026–27 FBR salaried slabs — monthly tax and take-home. Worked example, common mistakes and…
+- [Temperature Converter Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/temperature-guide.html): Learn how the Temperature Converter works and when to use it. Celsius, Fahrenheit and Kelvin. Worked example, common mistakes and FAQs included.
+- [Text Cleaner Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/text-cleaner-guide.html): Learn how the Text Cleaner works and when to use it. Remove extra spaces, blank lines and trim every line. Worked example, common mistakes and FAQs included.
+- [Time Duration Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/time-duration-guide.html): Learn how the Time Duration works and when to use it. Hours and minutes between two times. Worked example, common mistakes and FAQs included.
+- [Time Unit Converter Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/time-unit-guide.html): Learn how the Time Unit Converter works and when to use it. Seconds, minutes, hours, days, weeks and years. Worked example, common mistakes and FAQs included.
+- [Time Zone Converter Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/timezone-guide.html): Learn how the Time Zone Converter works and when to use it. Convert a time between UTC offsets. Worked example, common mistakes and FAQs included.
+- [Tip Calculator Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/tip-guide.html): Learn how the Tip Calculator works and when to use it. Tip amount and per-person split for a bill. Worked example, common mistakes and FAQs included.
+- [Triangle Area & Perimeter Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/triangle-guide.html): Learn how the Triangle Area & Perimeter works and when to use it. Area from base and height; perimeter from three sides. Worked example, common mistakes and…
+- [Unix Timestamp Converter Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/unix-guide.html): Learn how the Unix Timestamp Converter works and when to use it. Convert a Unix timestamp to a readable date. Worked example, common mistakes and FAQs included.
+- [URL Encode / Decode Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/url-encode-guide.html): Learn how the URL Encode / Decode works and when to use it. Percent-encode text for URLs, or decode it. Worked example, common mistakes and FAQs included.
+- [Username Generator Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/username-guide.html): Learn how the Username Generator works and when to use it. Username ideas from a word you like. Worked example, common mistakes and FAQs included.
+- [UUID Generator Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/uuid-guide.html): Learn how the UUID Generator works and when to use it. Random version-4 style UUIDs. Worked example, common mistakes and FAQs included.
+- [Volume Converter Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/volume-conv-guide.html): Learn how the Volume Converter works and when to use it. Litres, millilitres, gallons, cups and cubic metres. Worked example, common mistakes and FAQs included.
+- [Volume Calculator Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/volume-guide.html): Learn how the Volume Calculator works and when to use it. Volume of a box, cylinder or sphere. Worked example, common mistakes and FAQs included.
+- [Water Intake Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/water-guide.html): Learn how the Water Intake works and when to use it. Daily water based on body weight and exercise. Worked example, common mistakes and FAQs included.
+- [Weight Converter Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/weight-guide.html): Learn how the Weight Converter works and when to use it. Kilograms, grams, pounds, ounces, tonnes and maund. Worked example, common mistakes and FAQs included.
+- [Word Counter Guide: Words, Characters and Reading Time](https://zahidkhan-vydra.github.io/global-money/blog/word-counter-guide.html): Learn how the Word Counter works and when to use it. Words, sentences, paragraphs and reading time. Worked example, common mistakes and FAQs included.
+- [Word Frequency Counter Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/word-frequency-guide.html): Learn how the Word Frequency Counter works and when to use it. Most repeated words in a block of text. Worked example, common mistakes and FAQs included.
+- [Work Hours Calculator Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/work-hours-guide.html): Learn how the Work Hours Calculator works and when to use it. Weekly hours and pay from daily start and end times. Worked example, common mistakes and FAQs…
+- [Zakat Calculator Guide - Nisab and 2.5 Percent](https://zahidkhan-vydra.github.io/global-money/blog/zakat-calculator-guide-nisab-and-2-5-percent.html): Zakat is 2.5% of your zakatable wealth, paid when that wealth reaches the nisab threshold and a lunar year has passed. This guide explains what counts as…
+- [Zakat Calculator Guide - Formula & Examples](https://zahidkhan-vydra.github.io/global-money/blog/zakat-guide.html): Learn how the Zakat Calculator works and when to use it. 2.5% of zakatable wealth above the nisab threshold. Worked example, common mistakes and FAQs included.
